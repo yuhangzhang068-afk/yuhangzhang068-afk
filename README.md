@@ -6,7 +6,7 @@
 
 ## 可以直接试玩
 
-| <a href="https://yuhangzhang068-afk.github.io/otherline/app/"><img src="https://raw.githubusercontent.com/yuhangzhang068-afk/otherline/main/docs/images/square.png" width="260" alt="戏中人"></a> | <a href="https://yuhangzhang068-afk.github.io/one-line-arcade/"><img src="https://raw.githubusercontent.com/yuhangzhang068-afk/one-line-arcade/main/docs/screenshots/release/card-game-mobile.png" width="200" alt="一句话游戏机"></a> | <a href="https://yuhangzhang068-afk.github.io/shiomi-street/"><img src="https://raw.githubusercontent.com/yuhangzhang068-afk/shiomi-street/main/docs/evidence/p6-shots/s02_street_mid.png" width="360" alt="汐见街"></a> |
+| <a href="https://yuhangzhang068-afk.github.io/otherline/app/"><img src="https://raw.githubusercontent.com/yuhangzhang068-afk/otherline/main/docs/images/square.png" width="150" alt="戏中人"></a> | <a href="https://yuhangzhang068-afk.github.io/one-line-arcade/"><img src="https://raw.githubusercontent.com/yuhangzhang068-afk/one-line-arcade/main/docs/screenshots/release/card-game-mobile.png" width="150" alt="一句话游戏机"></a> | <a href="https://yuhangzhang068-afk.github.io/shiomi-street/"><img src="https://raw.githubusercontent.com/yuhangzhang068-afk/shiomi-street/main/docs/evidence/p6-shots/s02_street_mid.png" width="340" alt="汐见街"></a> |
 | :---: | :---: | :---: |
 | **[戏中人](https://yuhangzhang068-afk.github.io/otherline/app/)**<br>互动故事原型与[产品提案](https://github.com/yuhangzhang068-afk/otherline) | **[一句话游戏机](https://yuhangzhang068-afk.github.io/one-line-arcade/)**<br>写一句话，生成一局小游戏 · [代码](https://github.com/yuhangzhang068-afk/one-line-arcade) | **[汐见街](https://yuhangzhang068-afk.github.io/shiomi-street/)**<br>浏览器里的 3D 街道漫步 · [代码](https://github.com/yuhangzhang068-afk/shiomi-street) |
 
